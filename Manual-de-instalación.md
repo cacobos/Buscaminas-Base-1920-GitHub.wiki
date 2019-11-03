@@ -1,0 +1,1 @@
+Tan solo debes ir a la carpeta ejecutable y, una vez en ella, hacer doble click en Buscaminas.jar. También puedes descargarlo [aquí](https://github.com/cacobos/Buscaminas-Base-1920-GitHub/blob/master/ejecutable/Buscaminas.jar).
